@@ -183,26 +183,35 @@ export interface SkillGroup {
 }
 
 export const skillGroups: SkillGroup[] = [
-  { title: "Languages", skills: ["JavaScript", "TypeScript", "HTML", "CSS"] },
+  { title: "Languages", skills: ["JavaScript", "TypeScript", "SQL"] },
   {
     title: "Backend",
-    skills: ["Node.js", "Express.js", "REST APIs", "Microservices", "Socket.io", "JWT", "Auth0"],
+    skills: [
+      "Node.js",
+      "Express.js",
+      "REST API Development",
+      "API Integration",
+      "Asynchronous Programming",
+      "Socket.io",
+      "JWT Authentication",
+      "Auth0",
+    ],
   },
   {
     title: "Databases",
-    skills: ["MongoDB", "PostgreSQL", "MySQL", "Redis", "SQLite"],
+    skills: ["MongoDB", "PostgreSQL", "MySQL", "Redis"],
   },
   {
-    title: "Cloud & Infra",
-    skills: ["AWS S3", "AWS Lambda", "API Gateway"],
+    title: "Cloud & Services",
+    skills: ["AWS S3", "AWS Lambda", "Firebase", "Strapi"],
   },
   {
     title: "AI Integration",
-    skills: ["Groq (Mixtral, Llama)", "GPT-3.5 / 4.0", "Strapi", "Firebase"],
+    skills: ["GenAI API Integration"],
   },
   {
-    title: "Frontend & Tools",
-    skills: ["React.js", "Git", "Postman", "Jira"],
+    title: "Tools",
+    skills: ["Git", "GitHub", "Postman", "Jira"],
   },
 ];
 
