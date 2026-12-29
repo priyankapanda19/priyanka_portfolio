@@ -1,0 +1,209 @@
+@import "tailwindcss";
+
+@theme {
+  /* "Backend, made visible" — petrol-ink dark, jade-teal + amber duotone */
+  --color-deep: #030807;
+  --color-base: #06100e;
+  --color-elevated: #0b1815;
+  --color-ink: #e8f0ec;
+  --color-ink-muted: #8aa39b;
+  --color-accent: #2dd4bf;
+  --color-accent-bright: #5eead4;
+  --color-glow: #fbbf24;
+  --color-line: rgba(125, 240, 210, 0.1);
+  --color-surface: rgba(125, 240, 210, 0.05);
+
+  --font-display: var(--font-bricolage), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-hanken), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, monospace;
+
+  --ease-cinema: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+:root {
+  --bg-page: linear-gradient(180deg, #07110f 0%, #030807 100%);
+  --nav-bg: rgba(7, 17, 15, 0.75);
+  --nav-bg-solid: rgba(7, 17, 15, 0.95);
+  --glass-bg: linear-gradient(135deg, rgba(125, 240, 210, 0.09), rgba(125, 240, 210, 0.025) 60%);
+  --glass-bg-hover: linear-gradient(135deg, rgba(125, 240, 210, 0.14), rgba(125, 240, 210, 0.05) 60%);
+  --glass-shadow: 0 12px 40px -16px rgba(0, 10, 8, 0.65);
+  --glass-highlight: inset 0 1px 0 0 rgba(255, 255, 255, 0.12),
+    inset 0 0 22px -8px rgba(125, 240, 210, 0.16);
+  --gradient-ink-from: #ffffff;
+  --gradient-ink-to: rgba(220, 245, 238, 0.55);
+  --scrollbar-track: #06100e;
+  --scrollbar-thumb: rgba(125, 240, 210, 0.14);
+}
+
+/* ---------- Light mode overrides ---------- */
+html.light {
+  --color-deep: #efe9dc;
+  --color-base: #f5f0e6;
+  --color-elevated: #fffdf8;
+  --color-ink: #1a2420;
+  --color-ink-muted: #5c6b64;
+  --color-accent: #0d9488;
+  --color-accent-bright: #0f766e;
+  --color-glow: #b45309;
+  --color-line: rgba(26, 36, 32, 0.1);
+  --color-surface: rgba(26, 36, 32, 0.04);
+
+  --bg-page: linear-gradient(180deg, #faf8f3 0%, #f1ece1 100%);
+  --nav-bg: rgba(250, 248, 243, 0.78);
+  --nav-bg-solid: rgba(250, 248, 243, 0.96);
+  --glass-bg: linear-gradient(135deg, rgba(255, 253, 248, 0.78), rgba(255, 253, 248, 0.52) 60%);
+  --glass-bg-hover: linear-gradient(135deg, rgba(255, 253, 248, 0.9), rgba(255, 253, 248, 0.66) 60%);
+  --glass-shadow: 0 12px 34px -16px rgba(26, 36, 32, 0.26);
+  --glass-highlight: inset 0 1px 0 0 rgba(255, 255, 255, 0.85),
+    inset 0 0 22px -10px rgba(13, 148, 136, 0.12);
+  --gradient-ink-from: #14201b;
+  --gradient-ink-to: rgba(20, 32, 27, 0.55);
+  --scrollbar-track: #efe9dc;
+  --scrollbar-thumb: rgba(26, 36, 32, 0.18);
+
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+  color-scheme: dark;
+}
+
+body {
+  background: var(--bg-page) fixed;
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  transition: color 300ms ease;
+}
+
+::selection {
+  background: rgba(45, 212, 191, 0.35);
+  color: #ffffff;
+}
+
+/* Frosted glass surface */
+.glass {
+  position: relative;
+  background: var(--glass-bg);
+  border: 1px solid var(--color-line);
+  backdrop-filter: blur(20px) saturate(165%);
+  -webkit-backdrop-filter: blur(20px) saturate(165%);
+  border-radius: 16px;
+  box-shadow: var(--glass-shadow), var(--glass-highlight);
+}
+
+.glass-hover {
+  transition:
+    border-color 250ms var(--ease-cinema),
+    box-shadow 250ms var(--ease-cinema),
+    background 250ms var(--ease-cinema);
+}
+
+.glass-hover:hover {
+  background: var(--glass-bg-hover);
+  border-color: rgba(45, 212, 191, 0.45);
+  box-shadow:
+    var(--glass-highlight),
+    0 0 40px rgba(45, 212, 191, 0.22),
+    var(--glass-shadow);
+}
+
+/* Gradient headline text */
+.text-gradient {
+  background: linear-gradient(135deg, var(--gradient-ink-from) 30%, var(--gradient-ink-to));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.text-gradient-accent {
+  background: linear-gradient(120deg, #5eead4, #fbbf24);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+html.light .text-gradient-accent {
+  background: linear-gradient(120deg, #0d9488, #b45309);
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+
+/* Section eyebrow label */
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--color-accent-bright);
+}
+
+/* Visible keyboard focus */
+:focus-visible {
+  outline: 2px solid var(--color-accent-bright);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* Engineer dot grid for the fixed backdrop */
+.bg-dotgrid {
+  background-image: radial-gradient(var(--color-line) 1px, transparent 1px);
+  background-size: 30px 30px;
+}
+
+/* Horizontal data stream segment sweeping across the page */
+.stream-dash {
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(45, 212, 191, 0.35),
+    rgba(251, 191, 36, 0.32),
+    transparent
+  );
+  animation: stream-sweep 10s linear infinite;
+}
+
+@keyframes stream-sweep {
+  from {
+    transform: translateX(-110%);
+  }
+  to {
+    transform: translateX(420%);
+  }
+}
+
+/* Always-on shimmering gradient bar (section heading underline) */
+.shimmer-line {
+  background: linear-gradient(
+    90deg,
+    var(--color-accent),
+    var(--color-glow),
+    var(--color-accent-bright),
+    var(--color-accent)
+  );
+  background-size: 250% 100%;
+  animation: shimmer-sweep 3.2s linear infinite;
+}
+
+@keyframes shimmer-sweep {
+  to {
+    background-position: 250% 0;
+  }
+}
+
+/* Subtle custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--scrollbar-track);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--scrollbar-thumb);
+  border-radius: 8px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(45, 212, 191, 0.45);
+}
