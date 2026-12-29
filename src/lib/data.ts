@@ -1,10 +1,10 @@
 export const profile = {
   name: "Priyanka Panda",
-  role: "Backend Engineer",
+  role: "Backend Developer",
   tagline: "Node.js · APIs · Cloud",
   summary:
-    "Backend engineer specializing in Node.js, TypeScript, and scalable REST APIs. I build the systems behind the screen — JWT-secured auth, real-time game backends, and AI-integrated platforms — from data model to production deploy.",
-  location: "Bangalore, India",
+    "Backend developer specializing in Node.js, TypeScript, and scalable REST APIs. I build the systems behind the screen — JWT-secured auth, real-time game backends, and AI-integrated platforms — from data model to production deploy.",
+  location: "Bengaluru, India",
   email: "priyanka.panda.dev@gmail.com",
   phone: "+91 62893 31314",
   resumeFile: "/Priyanka_Panda_Resume.pdf",
@@ -35,10 +35,11 @@ export const experience: ExperienceItem[] = [
     company: "Terralogic Software Solutions",
     role: "Software Engineer I",
     period: "Mar 2025 — Present",
-    location: "Bangalore",
+    location: "Bengaluru",
     points: [
       "Building the backend for Smart Learn, an e-learning platform, with TypeScript and Node.js",
       "Designing and integrating Strapi-powered APIs for content and course delivery",
+      "Developing real-time messaging with Socket.io and working with MongoDB for complex queries and aggregation pipelines",
       "Working across Express.js, SQL, and AWS to ship and maintain production services",
     ],
   },
@@ -46,7 +47,7 @@ export const experience: ExperienceItem[] = [
     company: "Revenge Game Studios",
     role: "Backend Developer",
     period: "Oct 2024 — Nov 2024",
-    location: "Bangalore",
+    location: "Bengaluru",
     points: [
       "Developed the backend for Disco Fever and Big Bass Splash — real-money slot games",
       "Built game-logic and transaction APIs with TypeScript, Node.js, and Express.js",
@@ -67,12 +68,12 @@ export const experience: ExperienceItem[] = [
   },
   {
     company: "FunctionUp",
-    role: "Backend Developer Intern",
+    role: "Backend Development Trainee",
     period: "Jan 2022 — Jan 2023",
-    location: "Remote",
+    location: "Bengaluru",
     points: [
-      "Gained hands-on experience building APIs and backend logic with Node.js and Express.js",
-      "Modeled data and implemented CRUD services on MongoDB",
+      "Completed hands-on backend training focused on Node.js, JavaScript, TypeScript, Express.js, and MongoDB",
+      "Built REST APIs and practiced database operations, debugging, and API integration across five team-based projects",
     ],
   },
 ];
@@ -185,11 +186,11 @@ export const skillGroups: SkillGroup[] = [
   { title: "Languages", skills: ["JavaScript", "TypeScript", "HTML", "CSS"] },
   {
     title: "Backend",
-    skills: ["Node.js", "Express.js", "REST APIs", "Microservices", "Socket.io", "JWT"],
+    skills: ["Node.js", "Express.js", "REST APIs", "Microservices", "Socket.io", "JWT", "Auth0"],
   },
   {
     title: "Databases",
-    skills: ["MongoDB", "PostgreSQL", "MySQL", "SQLite"],
+    skills: ["MongoDB", "PostgreSQL", "MySQL", "Redis", "SQLite"],
   },
   {
     title: "Cloud & Infra",
@@ -201,7 +202,7 @@ export const skillGroups: SkillGroup[] = [
   },
   {
     title: "Frontend & Tools",
-    skills: ["React.js", "Git", "Postman"],
+    skills: ["React.js", "Git", "Postman", "Jira"],
   },
 ];
 

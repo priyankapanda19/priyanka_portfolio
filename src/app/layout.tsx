@@ -22,9 +22,9 @@ const jetbrains = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Priyanka Panda — Backend Engineer",
+  title: "Priyanka Panda — Backend Developer",
   description:
-    "Backend engineer specializing in Node.js, TypeScript, and scalable REST APIs — JWT-secured auth, real-time game backends, and AI-integrated platforms.",
+    "Backend developer specializing in Node.js, TypeScript, and scalable REST APIs — JWT-secured auth, real-time game backends, and AI-integrated platforms.",
   keywords: [
     "Priyanka Panda",
     "Backend Engineer",
@@ -37,9 +37,9 @@ export const metadata: Metadata = {
     "AWS",
   ],
   openGraph: {
-    title: "Priyanka Panda — Backend Engineer",
+    title: "Priyanka Panda — Backend Developer",
     description:
-      "Backend engineer building Node.js & TypeScript APIs — auth, real-time game backends, and AI-integrated platforms.",
+      "Backend developer building Node.js & TypeScript APIs — auth, real-time game backends, and AI-integrated platforms.",
     type: "website",
   },
 };
